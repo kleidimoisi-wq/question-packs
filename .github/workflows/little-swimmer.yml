@@ -6,7 +6,11 @@ permissions:
   contents: read
 jobs:
   build:
-    runs-on: macos-15-intel
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-26]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     defaults:
       run:
@@ -28,5 +32,5 @@ jobs:
           mkdir -p /tmp/out/Payload && cp -R "$APP" /tmp/out/Payload/ && cd /tmp/out && zip -qry Little-Swimmer.ipa Payload && ls -la
       - uses: actions/upload-artifact@v4
         with:
-          name: Little-Swimmer-ipa
+          name: Little-Swimmer-ipa-${{ matrix.os }}
           path: /tmp/out/Little-Swimmer.ipa
