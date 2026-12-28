@@ -1,0 +1,32 @@
+name: Build Little Swimmer
+on:
+  push:
+    branches: [little-swimmer]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: little-swimmer
+    steps:
+      - uses: actions/checkout@v4
+      - run: xcodebuild -version && xcodebuild -list -project LittleSwimmer.xcodeproj
+      - name: Build for iPhone and Watch
+        run: |
+          set -o pipefail
+          xcodebuild -project LittleSwimmer.xcodeproj -scheme LittleSwimmer -configuration Release \
+            -destination 'generic/platform=iOS' -derivedDataPath /tmp/dd CODE_SIGNING_ALLOWED=NO build \
+            | grep -E "error:|warning:|BUILD|\*\*"
+      - name: Package
+        run: |
+          APP=/tmp/dd/Build/Products/Release-iphoneos/LittleSwimmer.app
+          find "$APP" -maxdepth 3 | head -40
+          for p in "$APP" "$APP"/Watch/*.app; do plutil -p "$p/Info.plist" | grep -E "BundleIdentifier|Companion|WKApplication|MinimumOS|DisplayName"; lipo -archs "$p/$(plutil -extract CFBundleExecutable raw "$p/Info.plist")"; done
+          mkdir -p /tmp/out/Payload && cp -R "$APP" /tmp/out/Payload/ && cd /tmp/out && zip -qry Little-Swimmer.ipa Payload && ls -la
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Little-Swimmer-ipa
+          path: /tmp/out/Little-Swimmer.ipa

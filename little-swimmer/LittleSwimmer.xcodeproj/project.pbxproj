@@ -1,0 +1,538 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		010B0175BCBEB10F9993EF2C /* LittleSwimmerWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A19112C1F0D7B36540F5A9DD /* LittleSwimmerWatchApp.swift */; };
+		070EBAFA0B8B053CA965806B /* LittleSwimmerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F9321C05A804DAF632ED080 /* LittleSwimmerApp.swift */; };
+		0718012527E9479129D38274 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2940DAB25140F618864C0C5 /* Theme.swift */; };
+		0B5EE5540403CB4607AC765E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2940DAB25140F618864C0C5 /* Theme.swift */; };
+		2749864F24CF563EEC1166BE /* Lessons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29835DA329A7FCC05BA5015E /* Lessons.swift */; };
+		2D25DDD41F398C5A549FFF24 /* WatchTrainingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E1FE0E392621EBE5CE9E274 /* WatchTrainingView.swift */; };
+		491F49BA637559C1C3FEDAC7 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F6C6704FD1921604B0EC6A0 /* Store.swift */; };
+		4ACD4F230612FE33311DC1F7 /* TrainingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EE771A19C937859CF64734A /* TrainingView.swift */; };
+		5795E6E0805FA2BAAFEEE657 /* Drawings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6869359DA54C4D661853C933 /* Drawings.swift */; };
+		719AFA02FCF3FB7822CBE4E2 /* DiplomaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 081038CE8AF4D84ADFC9D064 /* DiplomaView.swift */; };
+		91BA983A87D4B9008BAA506F /* Progress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7408172E093E722B9FABACAE /* Progress.swift */; };
+		9AA6CE9C38F2BB18F7EB38AF /* Lesson.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3BBBF41B7E501E317F29C2D /* Lesson.swift */; };
+		9AE066F8DBECC20E5838853D /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F6C6704FD1921604B0EC6A0 /* Store.swift */; };
+		A3A640A3999E14177380B178 /* WatchHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E058A3619B08CA12CA0C900C /* WatchHomeView.swift */; };
+		B40FF14E5CBE42719EBE7F6E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BA284484083739ADBFD967BA /* Assets.xcassets */; };
+		BDDFD869CE66AF296253D3AE /* Lessons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29835DA329A7FCC05BA5015E /* Lessons.swift */; };
+		BEE293B396F144F52150F0B7 /* Lesson.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3BBBF41B7E501E317F29C2D /* Lesson.swift */; };
+		C1A0913A6B515EF584386A21 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D082BE1FF865F6B2C3FB9D6 /* HomeView.swift */; };
+		D23323471B8A5CF884EA914E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7755F8293F70B76AB1344FE8 /* Assets.xcassets */; };
+		D51B59E499E201570CF36DF7 /* LessonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4289675311AD1D549353867 /* LessonView.swift */; };
+		E68BBA3021E5A50505727597 /* Drawings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6869359DA54C4D661853C933 /* Drawings.swift */; };
+		F9170940B3D0E025C74087DD /* LittleSwimmerWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = CCDE330EDBE1680CB60372CA /* LittleSwimmerWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F9F64B7D69DFD870D582BC2E /* Progress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7408172E093E722B9FABACAE /* Progress.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		588EE7988B7083AE2772A41C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2F7F3F250C80D3A6C0DE39AA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 98F76D0F318C84EDD3965704;
+			remoteInfo = LittleSwimmerWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		82A0801DE0EF16D7D728803A /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				F9170940B3D0E025C74087DD /* LittleSwimmerWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		081038CE8AF4D84ADFC9D064 /* DiplomaView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DiplomaView.swift; sourceTree = "<group>"; };
+		29835DA329A7FCC05BA5015E /* Lessons.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Lessons.swift; sourceTree = "<group>"; };
+		2E1FE0E392621EBE5CE9E274 /* WatchTrainingView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchTrainingView.swift; sourceTree = "<group>"; };
+		3EE771A19C937859CF64734A /* TrainingView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TrainingView.swift; sourceTree = "<group>"; };
+		4D082BE1FF865F6B2C3FB9D6 /* HomeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		5F9321C05A804DAF632ED080 /* LittleSwimmerApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LittleSwimmerApp.swift; sourceTree = "<group>"; };
+		6869359DA54C4D661853C933 /* Drawings.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Drawings.swift; sourceTree = "<group>"; };
+		6F6C6704FD1921604B0EC6A0 /* Store.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		7408172E093E722B9FABACAE /* Progress.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Progress.swift; sourceTree = "<group>"; };
+		7755F8293F70B76AB1344FE8 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A19112C1F0D7B36540F5A9DD /* LittleSwimmerWatchApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LittleSwimmerWatchApp.swift; sourceTree = "<group>"; };
+		A4289675311AD1D549353867 /* LessonView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LessonView.swift; sourceTree = "<group>"; };
+		B41E0FF3D0DBA3F5E4CD3BDB /* LittleSwimmer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LittleSwimmer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BA284484083739ADBFD967BA /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C2940DAB25140F618864C0C5 /* Theme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		C3BBBF41B7E501E317F29C2D /* Lesson.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Lesson.swift; sourceTree = "<group>"; };
+		CCDE330EDBE1680CB60372CA /* LittleSwimmerWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LittleSwimmerWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E058A3619B08CA12CA0C900C /* WatchHomeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchHomeView.swift; sourceTree = "<group>"; };
+		E392C8CAF07968760CB8E719 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		35A299CC98160B66A2A1CC12 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D102E5AF21C387DC7FE05B03 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1ABBB3489F76F88D0BA27685 /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				A19112C1F0D7B36540F5A9DD /* LittleSwimmerWatchApp.swift */,
+				E058A3619B08CA12CA0C900C /* WatchHomeView.swift */,
+				2E1FE0E392621EBE5CE9E274 /* WatchTrainingView.swift */,
+				BA284484083739ADBFD967BA /* Assets.xcassets */,
+				E392C8CAF07968760CB8E719 /* Info.plist */,
+			);
+			name = Watch;
+			path = Watch;
+			sourceTree = "<group>";
+		};
+		1F7619DAE4FBEEE224D8E61B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		8C4A6B431E3A7229874ECF6B = {
+			isa = PBXGroup;
+			children = (
+				A7F30F53ED685804DC5B5ED3 /* Products */,
+				1F7619DAE4FBEEE224D8E61B /* Frameworks */,
+				EE2EE815EB6B828436A20B3B /* iPhone */,
+				1ABBB3489F76F88D0BA27685 /* Watch */,
+				932F13C71EDD581DF6565E84 /* Shared */,
+			);
+			sourceTree = "<group>";
+		};
+		932F13C71EDD581DF6565E84 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				6869359DA54C4D661853C933 /* Drawings.swift */,
+				C3BBBF41B7E501E317F29C2D /* Lesson.swift */,
+				29835DA329A7FCC05BA5015E /* Lessons.swift */,
+				7408172E093E722B9FABACAE /* Progress.swift */,
+				6F6C6704FD1921604B0EC6A0 /* Store.swift */,
+				C2940DAB25140F618864C0C5 /* Theme.swift */,
+			);
+			name = Shared;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		A7F30F53ED685804DC5B5ED3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B41E0FF3D0DBA3F5E4CD3BDB /* LittleSwimmer.app */,
+				CCDE330EDBE1680CB60372CA /* LittleSwimmerWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EE2EE815EB6B828436A20B3B /* iPhone */ = {
+			isa = PBXGroup;
+			children = (
+				081038CE8AF4D84ADFC9D064 /* DiplomaView.swift */,
+				4D082BE1FF865F6B2C3FB9D6 /* HomeView.swift */,
+				A4289675311AD1D549353867 /* LessonView.swift */,
+				5F9321C05A804DAF632ED080 /* LittleSwimmerApp.swift */,
+				3EE771A19C937859CF64734A /* TrainingView.swift */,
+				7755F8293F70B76AB1344FE8 /* Assets.xcassets */,
+			);
+			name = iPhone;
+			path = iPhone;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6AF506737041D5E049F73227 /* LittleSwimmer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1B74E9AC9868756C398056BC /* Build configuration list for PBXNativeTarget "LittleSwimmer" */;
+			buildPhases = (
+				2D53D9C9A2F18E7DC6774DF4 /* Sources */,
+				35A299CC98160B66A2A1CC12 /* Frameworks */,
+				A4B73AF7C045B4E1BFE867E5 /* Resources */,
+				82A0801DE0EF16D7D728803A /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				52E96A6C02DAD826E08B46DF /* PBXTargetDependency */,
+			);
+			name = LittleSwimmer;
+			productName = LittleSwimmer;
+			productReference = B41E0FF3D0DBA3F5E4CD3BDB /* LittleSwimmer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		98F76D0F318C84EDD3965704 /* LittleSwimmerWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4995E0BB5F407FF9E172362A /* Build configuration list for PBXNativeTarget "LittleSwimmerWatch" */;
+			buildPhases = (
+				31A2A78FAEAFCAA620E67260 /* Sources */,
+				D102E5AF21C387DC7FE05B03 /* Frameworks */,
+				A56B91908CE4DA5D5B38A70C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LittleSwimmerWatch;
+			productName = LittleSwimmerWatch;
+			productReference = CCDE330EDBE1680CB60372CA /* LittleSwimmerWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2F7F3F250C80D3A6C0DE39AA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					6AF506737041D5E049F73227 = {
+						ProvisioningStyle = Automatic;
+					};
+					98F76D0F318C84EDD3965704 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 25620DB579923807991C2B41 /* Build configuration list for PBXProject "LittleSwimmer" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8C4A6B431E3A7229874ECF6B;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = A7F30F53ED685804DC5B5ED3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6AF506737041D5E049F73227 /* LittleSwimmer */,
+				98F76D0F318C84EDD3965704 /* LittleSwimmerWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A4B73AF7C045B4E1BFE867E5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D23323471B8A5CF884EA914E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A56B91908CE4DA5D5B38A70C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B40FF14E5CBE42719EBE7F6E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2D53D9C9A2F18E7DC6774DF4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				719AFA02FCF3FB7822CBE4E2 /* DiplomaView.swift in Sources */,
+				C1A0913A6B515EF584386A21 /* HomeView.swift in Sources */,
+				D51B59E499E201570CF36DF7 /* LessonView.swift in Sources */,
+				070EBAFA0B8B053CA965806B /* LittleSwimmerApp.swift in Sources */,
+				4ACD4F230612FE33311DC1F7 /* TrainingView.swift in Sources */,
+				5795E6E0805FA2BAAFEEE657 /* Drawings.swift in Sources */,
+				BEE293B396F144F52150F0B7 /* Lesson.swift in Sources */,
+				2749864F24CF563EEC1166BE /* Lessons.swift in Sources */,
+				91BA983A87D4B9008BAA506F /* Progress.swift in Sources */,
+				491F49BA637559C1C3FEDAC7 /* Store.swift in Sources */,
+				0B5EE5540403CB4607AC765E /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31A2A78FAEAFCAA620E67260 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				010B0175BCBEB10F9993EF2C /* LittleSwimmerWatchApp.swift in Sources */,
+				A3A640A3999E14177380B178 /* WatchHomeView.swift in Sources */,
+				2D25DDD41F398C5A549FFF24 /* WatchTrainingView.swift in Sources */,
+				E68BBA3021E5A50505727597 /* Drawings.swift in Sources */,
+				9AA6CE9C38F2BB18F7EB38AF /* Lesson.swift in Sources */,
+				BDDFD869CE66AF296253D3AE /* Lessons.swift in Sources */,
+				F9F64B7D69DFD870D582BC2E /* Progress.swift in Sources */,
+				9AE066F8DBECC20E5838853D /* Store.swift in Sources */,
+				0718012527E9479129D38274 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		52E96A6C02DAD826E08B46DF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = LittleSwimmerWatch;
+			target = 98F76D0F318C84EDD3965704 /* LittleSwimmerWatch */;
+			targetProxy = 588EE7988B7083AE2772A41C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1D584ECDB5963C0536303384 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				INFOPLIST_FILE = Watch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Debug;
+		};
+		7A055001E6478DB7134EE113 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_BUNDLE_ID = app.littleswimmer.s723d2aeb;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Swimmer;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9C950213E881807417CD9A56 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				INFOPLIST_FILE = Watch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Release;
+		};
+		9D93A0B9F738AC8357AB9B2D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_BUNDLE_ID = app.littleswimmer.s723d2aeb;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Swimmer;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		ADB815D934DF9FF5CB0F4770 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F9C3B7659C8DF06979CD4639 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1B74E9AC9868756C398056BC /* Build configuration list for PBXNativeTarget "LittleSwimmer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9C3B7659C8DF06979CD4639 /* Release */,
+				ADB815D934DF9FF5CB0F4770 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		25620DB579923807991C2B41 /* Build configuration list for PBXProject "LittleSwimmer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A055001E6478DB7134EE113 /* Debug */,
+				9D93A0B9F738AC8357AB9B2D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4995E0BB5F407FF9E172362A /* Build configuration list for PBXNativeTarget "LittleSwimmerWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C950213E881807417CD9A56 /* Release */,
+				1D584ECDB5963C0536303384 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2F7F3F250C80D3A6C0DE39AA /* Project object */;
+}
