@@ -1,0 +1,492 @@
+[
+ {
+  "id": 4,
+  "natur": {
+   "q": [
+    "Warum ist der Himmel am Tag blau?|Die Luft streut blaues Licht stärker als rotes|Der Himmel spiegelt das Meer|Die Luft ist blau gefärbt|Das Weltall ist blau|Am Abend geht das Licht einen längeren Weg durch die Luft. Dann bleibt vor allem Rot übrig.||",
+    "Welcher Stoff ist der härteste in der Natur?|Diamant|Gold|Eisen|Granit|Diamanten bestehen aus Kohlenstoff, genau wie die weiche Mine in deinem Bleistift.||",
+    "Eine Pfütze verschwindet an der Sonne. Was passiert mit dem Wasser?|Es verdunstet|Es gefriert|Es wird zu Sand|Es verbrennt|Das Wasser schwebt als unsichtbarer Dampf in der Luft. Später kann daraus wieder Regen werden.||",
+    "Welcher Planet heisst auch «der Rote Planet»?|Mars|Venus|Jupiter|Uranus|Sein Staub enthält Rost. Darum sieht er rötlich aus.||",
+    "Wie lange braucht der Mond ungefähr für eine Runde um die Erde?|einen Monat|einen Tag|eine Woche|ein Jahr|Es sind rund 27 Tage. Das Wort Monat ist mit dem Wort Mond verwandt.|Mond|Der Vollmond",
+    "Warum leuchtet der Mond?|Die Sonne strahlt ihn an|In ihm brennt ein Feuer|Er ist ein kleiner Stern|Die Erde schickt ihm Strom|Der Mond macht selber kein Licht. Er wirft nur das Sonnenlicht zurück.|Mond|Die dunklen Flecken sind alte Lavaflächen",
+    "Was misst man mit einem Barometer?|den Luftdruck|die Temperatur|die Windrichtung|die Regenmenge|Sinkt der Luftdruck schnell, kommt oft schlechtes Wetter.||",
+    "Welcher Teil der Pflanze holt das Wasser aus dem Boden?|die Wurzel|die Blüte|das Blatt|die Frucht|Die Wurzeln halten die Pflanze auch fest, damit der Wind sie nicht umwirft.||",
+    "Warum hört man im Weltall keinen Schall?|Es gibt dort keine Luft|Es ist dort zu dunkel|Es ist dort zu laut|Die Sterne sind zu klein|Schall braucht Teilchen, die er zum Schwingen bringt. Astronauten sprechen darum über Funk.||",
+    "Wie viele Zähne hat ein vollständiges Gebiss bei Erwachsenen?|32|20|24|40|Dabei sind vier Weisheitszähne mitgezählt. Das Milchgebiss hat nur 20 Zähne.||",
+    "Welches ist das grösste Organ des Menschen?|die Haut|die Leber|das Herz|das Gehirn|Bei Erwachsenen ist sie zusammen fast 2 Quadratmeter gross.||",
+    "Wo nimmt dein Körper die meisten Nährstoffe aus dem Essen auf?|im Dünndarm|im Mund|in der Lunge|in der Speiseröhre|Der Dünndarm ist mehrere Meter lang und liegt gefaltet in deinem Bauch.||",
+    "Welche Zellen im Blut kämpfen gegen Krankheiten?|die weissen Blutkörperchen|die roten Blutkörperchen|die Blutplättchen|die Nervenzellen|Die roten Blutkörperchen haben eine andere Aufgabe: Sie bringen Sauerstoff durch den Körper.||",
+    "Du lässt auf dem Mond einen Hammer und eine Feder fallen. Was ist zuerst unten?|Beide sind gleichzeitig unten|der Hammer|die Feder|Beide schweben weg|Ein Astronaut hat es 1971 ausprobiert. Ohne Luft wird die Feder nicht gebremst.|Apollo 11|Ein Astronaut auf dem Mond",
+    "Womit hebst du mit wenig Kraft einen schweren Stein an?|mit einem langen Hebel|mit einem kurzen Faden|mit einem nassen Tuch|mit einem Spiegel|Je länger der Hebel auf deiner Seite ist, desto weniger Kraft brauchst du.||",
+    "Womit wird in der Schweiz am meisten Strom erzeugt?|mit Wasserkraft|mit Kohle|mit Wind|mit Erdöl|Mehr als die Hälfte des Schweizer Stroms kommt aus Flüssen und Stauseen.||",
+    "Was sind Fossilien?|versteinerte Reste von Lebewesen|sehr alte Münzen|Steine aus dem Weltall|gefrorene Regentropfen|Durch Fossilien wissen wir, wie Dinosaurier ausgesehen haben.|Tyrannosaurus|Ein Skelett von Tyrannosaurus rex",
+    "Was kannst du an den Ringen eines Baumstamms ablesen?|wie alt der Baum ist|wie hoch der Baum ist|wie viele Vögel darin lebten|wie tief die Wurzeln sind|Pro Jahr wächst ein Ring. Breite Ringe zeigen gute Jahre mit genug Wasser.||",
+    "Warum werfen Laubbäume im Herbst ihre Blätter ab?|Sie sparen im Winter Wasser|Die Blätter sind zu schwer|Der Wind reisst alle ab|Sie brauchen Platz für Vögel|Über die Blätter verdunstet viel Wasser. Aus gefrorenem Boden kann der Baum kaum Wasser holen.||",
+    "Woraus entsteht Rost?|aus Eisen, Sauerstoff und Wasser|aus Gold und Sand|aus Holz und Salz|aus Glas und Hitze|Farbe oder Öl schützt das Eisen. Darum wird ein Velo geölt und lackiert.||",
+    "Warum gibt es Erdbeben?|Grosse Platten der Erdkruste verschieben sich|Der Mond stösst an die Erde|Die Meere sind zu schwer|Die Wolken drücken auf den Boden|Diese Platten bewegen sich nur wenige Zentimeter pro Jahr. Manchmal verhaken sie sich und rucken plötzlich.||",
+    "Welcher Nadelbaum verliert im Herbst seine Nadeln?|die Lärche|die Tanne|die Fichte|die Föhre|Vorher färben sich ihre Nadeln goldgelb. Das sieht man in den Alpen im Oktober gut.||",
+    "Was passiert mit deinem Puls, wenn du rennst?|Er wird schneller|Er wird langsamer|Er hört auf|Er bleibt genau gleich|Die Muskeln brauchen mehr Sauerstoff. Darum pumpt das Herz schneller.||",
+    "Warum trägst du im Winter besser mehrere dünne Schichten?|Die Luft dazwischen hält warm|Dünne Stoffe erzeugen Wärme|Die Kälte mag keine Farben|Man wird dadurch leichter|Luft leitet Wärme schlecht. Auch Vögel plustern sich darum bei Kälte auf.||"
+   ]
+  },
+  "welt": {
+   "q": [
+    "Welcher Fluss hat in der Schweiz den längsten Weg?|der Rhein|die Aare|die Rhone|die Reuss|Es sind rund 375 Kilometer. Die Aare ist der längste Fluss, der ganz in der Schweiz liegt.|Rhein|Der Rheinfall bei Schaffhausen",
+    "Wie heisst der höchste Berggipfel der Schweiz?|Dufourspitze|Matterhorn|Eiger|Säntis|Sie ist 4634 Meter hoch und liegt im Kanton Wallis.||",
+    "Welche Sprache ist keine Landessprache der Schweiz?|Englisch|Rätoromanisch|Italienisch|Französisch|Die vier Landessprachen sind Deutsch, Französisch, Italienisch und Rätoromanisch.||",
+    "Welches ist der grösste See, der ganz in der Schweiz liegt?|der Neuenburgersee|der Genfersee|der Bodensee|der Zürichsee|Genfersee und Bodensee sind grösser, gehören aber auch zu anderen Ländern.||",
+    "Welches ist der grösste Kontinent?|Asien|Afrika|Europa|Südamerika|In Asien leben mehr als die Hälfte aller Menschen.||",
+    "Welches ist die grösste heisse Wüste der Welt?|die Sahara|die Gobi|die Kalahari|die Atacama|Sie liegt in Nordafrika und ist fast so gross wie die USA.||",
+    "In welcher Stadt steht die Freiheitsstatue?|New York|Paris|London|Sydney|Sie war ein Geschenk von Frankreich und kam in Einzelteilen mit dem Schiff an.||",
+    "Welches Land hat am meisten Einwohner?|Indien|USA|Russland|Brasilien|In Indien leben über 1,4 Milliarden Menschen. China hat fast gleich viele.||",
+    "Wie lange dauert ein Fussballspiel ohne Nachspielzeit?|90 Minuten|60 Minuten|80 Minuten|100 Minuten|Es sind zwei Halbzeiten zu 45 Minuten.|Fussballspiel|Zweikampf um den Ball",
+    "Welche Karte bedeutet, dass ein Spieler sofort vom Platz muss?|die rote Karte|die gelbe Karte|die blaue Karte|die grüne Karte|Auch zwei gelbe Karten im gleichen Spiel führen zu Rot.|Fussballschiedsrichter|Ein Schiedsrichter",
+    "Wie viele Ringe hat das Zeichen der Olympischen Spiele?|5|4|6|7|Die Ringe stehen für fünf Erdteile, die im Sport verbunden sind.||",
+    "Welcher Tunnel ist der längste Eisenbahntunnel der Welt?|der Gotthard-Basistunnel|der Eurotunnel|der Lötschberg-Scheiteltunnel|der Simplontunnel|Er ist 57 Kilometer lang und führt unter den Alpen hindurch.||"
+   ],
+   "cap": [
+    "Norwegen|Oslo|no|",
+    "Schweden|Stockholm|se|",
+    "Dänemark|Kopenhagen|dk|",
+    "Finnland|Helsinki|fi|",
+    "Polen|Warschau|pl|",
+    "Tschechien|Prag|cz|",
+    "Ungarn|Budapest|hu|",
+    "Griechenland|Athen|gr|",
+    "Irland|Dublin|ie|",
+    "den Niederlanden|Amsterdam|nl|",
+    "Nordmazedonien|Skopje|mk|",
+    "Japan|Tokio|jp|"
+   ],
+   "hist": [
+    "Christoph Kolumbus erreichte Amerika|1492|Er glaubte bis zu seinem Tod, er sei in Asien gelandet.|",
+    "Johannes Gutenberg druckte Bücher mit beweglichen Buchstaben|1450|Vorher wurden Bücher in Europa meist von Hand abgeschrieben.|",
+    "Die Berliner Mauer fiel|1989|Sie hatte die Stadt Berlin 28 Jahre lang geteilt.|Brandenburger Tor",
+    "Die Titanic sank im Atlantik|1912|Sie stiess auf ihrer ersten Fahrt mit einem Eisberg zusammen.|",
+    "Carl Benz meldete sein Auto mit Benzinmotor zum Patent an|1886|Es hatte nur drei Räder und fuhr etwa 16 km/h.|",
+    "Der Eiffelturm in Paris wurde eröffnet|1889|Er sollte nach 20 Jahren wieder abgebaut werden, blieb dann aber stehen.|Eiffelturm",
+    "Der Vulkan Vesuv verschüttete die Stadt Pompeji|79|Unter der Asche blieben Häuser, Bilder und sogar Brote erhalten.|"
+   ]
+  },
+  "tiere": {
+   "q": [
+    "Welches Tier bewegt sich in den Bäumen besonders langsam?|das Faultier|der Gibbon|der Marder|das Eichhörnchen|In seinem Fell wachsen Algen. Sie färben es grünlich und tarnen es.||",
+    "Welches ist das grösste Landtier?|der Afrikanische Elefant|das Nashorn|das Nilpferd|der Eisbär|Ein grosser Bulle wiegt rund 6 Tonnen, so viel wie vier Autos.||",
+    "Welcher Vogel ist im Sturzflug der schnellste?|der Wanderfalke|die Amsel|der Storch|die Möwe|Er erreicht über 300 km/h und ist damit das schnellste Tier der Welt.||",
+    "Was wird aus einer Kaulquappe?|ein Frosch|ein Fisch|eine Eidechse|eine Schnecke|Zuerst wachsen die Hinterbeine, dann die Vorderbeine. Zuletzt verschwindet der Schwanz.||",
+    "Bei welchem Tier trägt das Männchen die Jungen im Bauch?|beim Seepferdchen|beim Delfin|beim Hai|beim Biber|Das Weibchen legt die Eier in eine Tasche am Bauch des Männchens.||",
+    "Warum wechselt ein Chamäleon vor allem die Farbe?|Es zeigt seine Stimmung|Es will schlafen|Es hat Hunger|Es wird älter|Auch die Temperatur spielt eine Rolle. Dunkle Haut wird an der Sonne schneller warm.||",
+    "Welches Tier hält keinen echten Winterschlaf?|das Eichhörnchen|der Igel|das Murmeltier|der Siebenschläfer|Es ruht viel, wacht aber immer wieder auf und sucht seine versteckten Nüsse.||",
+    "Womit nimmt eine Schlange Gerüche auf?|mit der Zunge|mit den Schuppen|mit dem Schwanz|mit den Augen|Darum züngelt sie ständig. Die Spitzen bringen Duftstoffe zu einem Organ im Gaumen.||",
+    "Was steckt in den Höckern eines Kamels?|Fett|Wasser|Luft|Knochen|Das Fett ist sein Vorrat. So kommt es lange ohne Futter aus.||",
+    "Womit atmen Fische?|mit Kiemen|mit Lungen|mit den Flossen|mit den Schuppen|Die Kiemen holen den Sauerstoff aus dem Wasser.||",
+    "Wie viele Kammern hat der Magen einer Kuh?|4|1|2|8|Sie heissen Pansen, Netzmagen, Blättermagen und Labmagen. Die Kuh kaut ihr Futter zweimal.||",
+    "Warum dreht eine Eule den Kopf so weit?|Sie kann ihre Augen kaum bewegen|Sie hört nichts|Sie will Feinde erschrecken|Sie hat keinen Hals|Sie schafft bis zu 270 Grad, also drei Viertel einer ganzen Drehung.||",
+    "Wie heisst ein junges Wildschwein?|Frischling|Welpe|Kitz|Fohlen|Frischlinge haben helle Streifen. Damit sind sie im Wald gut getarnt.||",
+    "Was passiert, wenn ein Hai einen Zahn verliert?|Ein neuer rückt nach|Die Lücke bleibt|Er frisst nur noch Pflanzen|Er stirbt|Hinter der ersten Zahnreihe warten schon weitere Reihen.|Weisser Hai|Ein Weisser Hai",
+    "Welcher Vogel legt seine Eier in fremde Nester?|der Kuckuck|die Meise|der Specht|die Schwalbe|Der junge Kuckuck wirft oft die anderen Eier aus dem Nest.||",
+    "Was können Ameisen besonders gut?|viel mehr tragen, als sie selber wiegen|lange tauchen|laut singen|im Dunkeln leuchten|Sie arbeiten zusammen und legen Duftspuren, damit andere den Weg finden.||"
+   ]
+  },
+  "deutsch": {
+   "spell": [
+    "Rhythmus|Rythmus|Rhytmus",
+    "Widerstand|Wiederstand|Widerstant",
+    "Adresse|Addresse|Adrese",
+    "Maschine|Maschiene|Maschinne",
+    "Programm|Program|Progamm",
+    "Paket|Packet|Pakket",
+    "Karussell|Karusell|Karrussel",
+    "gefährlich|gefehrlich|geferlich",
+    "plötzlich|plözlich|plötzlig",
+    "Gewitter|Gewiter|Gewidter",
+    "Ernährung|Ernärung|Ernehrung",
+    "Hindernis|Hinderniss|Hinternis",
+    "Quelle|Kwelle|Quele",
+    "Lehrerin|Lererin|Leererin"
+   ],
+   "art": [
+    "Schatten|der",
+    "Messer|das",
+    "Butter|die",
+    "Löffel|der",
+    "Gabel|die",
+    "Geheimnis|das",
+    "Zeugnis|das",
+    "Mut|der",
+    "Geduld|die",
+    "Flugzeug|das",
+    "Reise|die",
+    "Sturm|der"
+   ],
+   "wort": [
+    "Hoffnung|Nomen",
+    "klettern|Verb",
+    "ehrlich|Adjektiv",
+    "Krankheit|Nomen",
+    "erfinden|Verb",
+    "neugierig|Adjektiv",
+    "Ergebnis|Nomen",
+    "denken|Verb",
+    "sauber|Adjektiv",
+    "freundlich|Adjektiv"
+   ],
+   "pl": [
+    "der Kaktus|die Kakteen|die Kakten|die Kakteens",
+    "das Rad|die Räder|die Rade|die Räders",
+    "der Zahn|die Zähne|die Zahne|die Zähner",
+    "das Buch|die Bücher|die Büche|die Buchen",
+    "die Maus|die Mäuse|die Mause|die Mäusen",
+    "das Ei|die Eier|die Eie|die Eiers",
+    "der Ball|die Bälle|die Balle|die Bäller",
+    "der Wald|die Wälder|die Walde|die Wälde"
+   ]
+  },
+  "english": {
+   "en": [
+    "Mannschaft|team|sport|",
+    "rennen|to run|sport|",
+    "schiessen|to shoot|sport|",
+    "üben|to practise|sport|",
+    "Ärztin|doctor|people|",
+    "Lehrer|teacher|people|",
+    "Freund|friend|people|",
+    "Nachbar|neighbour|people|",
+    "Strand|beach|place|",
+    "Wald|forest|place|",
+    "Spital|hospital|place|",
+    "Bahnhof|station|place|",
+    "traurig|sad|adj|",
+    "glücklich|happy|adj|",
+    "mutig|brave|adj|",
+    "schwer (Gewicht)|heavy|adj|",
+    "Schmetterling|butterfly|animal|Schwalbenschwanz (Schmetterling)",
+    "Affe|monkey|animal|",
+    "Frosch|frog|animal|",
+    "Kaninchen|rabbit|animal|",
+    "sparen|to save|money|",
+    "bezahlen|to pay|money|",
+    "billig|cheap|money|",
+    "teuer|expensive|money|"
+   ],
+   "satz": [
+    "She ___ got a new bike.|has|have|is|Sie hat ein neues Velo. Bei he, she, it: has.",
+    "My father ___ cook very well.|can|cans|is|Mein Vater kann sehr gut kochen. can bekommt nie ein -s.",
+    "___ are you from?|Where|Who|When|Woher kommst du?",
+    "I ___ watching TV now.|am|is|are|Ich schaue gerade fern. Was jetzt passiert: am, is oder are und -ing.",
+    "We ___ at home yesterday.|were|was|are|Wir waren gestern zu Hause. I was, aber we were.",
+    "She ___ like spiders.|doesn't|don't|isn't|Sie mag keine Spinnen.",
+    "This bag is ___ than that one.|heavier|heavy|heaviest|Diese Tasche ist schwerer als jene.",
+    "There ___ a dog in the car.|is|are|am|Im Auto ist ein Hund.",
+    "He is looking at ___.|me|I|my|Er schaut mich an.",
+    "We have lunch ___ twelve o'clock.|at|on|in|Wir essen um zwölf Uhr zu Mittag. Bei Uhrzeiten steht at."
+   ]
+  },
+  "shqip": {
+   "sq": [
+    "Buch|libër|thing|",
+    "Tisch|tavolinë|thing|",
+    "Tür|derë|thing|",
+    "Schule|shkollë|thing|",
+    "Milch|qumësht|food|",
+    "Apfel|mollë|food|",
+    "Käse|djathë|food|",
+    "Pferd|kalë|animal|Hauspferd",
+    "Vogel|zog|animal|",
+    "Meer|det|nature|",
+    "Stern|yll|nature|",
+    "Mutter|nënë|family|",
+    "Vater|baba|family|",
+    "Guten Tag|mirëdita|talk|"
+   ]
+  },
+  "stories": [
+   {
+    "lang": "de",
+    "title": "Wer staut den Bach?",
+    "photo": "Biber",
+    "text": "Seit einer Woche stand die Wiese von Bauer Frei unter Wasser. «Da hat jemand den Bach gestaut», schimpfte er. «Bestimmt waren es Kinder.» Nora und Tim fanden das ungerecht. Sie wollten beweisen, dass es niemand aus ihrer Klasse war.\n\nAm Bach entdeckten sie einen Damm aus Ästen und Schlamm. Tim zeigte auf einen Baumstumpf. Er war spitz wie ein Bleistift, und rundherum lagen helle Holzspäne. «Eine Säge schneidet gerade», sagte Nora. «Das hier waren Zähne.»\n\nAm Abend versteckten sie sich mit Noras Mutter hinter einem Busch. Lange geschah nichts. Dann platschte es, und ein brauner Kopf glitt durchs Wasser. Im Maul trug das Tier einen Ast. Tim hielt den Atem an und machte ein einziges Foto, ohne Blitz.\n\nBauer Frei betrachtete das Bild am nächsten Morgen lange. «Da muss ich mich wohl entschuldigen», brummte er. Dann rief er die Wildhüterin an und fragte, wie seine Wiese und der Biber beide Platz finden könnten.",
+    "q": [
+     "Welches Problem hatte Bauer Frei?|Seine Wiese stand unter Wasser|Sein Traktor war kaputt|Sein Hund war weg|Sein Zaun war offen",
+     "Wen verdächtigte er zuerst?|Kinder|die Wildhüterin|einen Biber|Noras Mutter",
+     "Woran merkte Nora, dass keine Säge benutzt wurde?|Der Stumpf war spitz und nicht gerade|Der Baum stand noch|Es lag kein Holz herum|Tim hatte die Säge versteckt",
+     "Warum machte Tim das Foto wohl ohne Blitz?|Er wollte das Tier nicht erschrecken|Es war heller Tag|Die Kamera war kaputt|Nora hatte es verboten",
+     "Was zeigt der Schluss über Bauer Frei?|Er sieht seinen Fehler ein und sucht eine gute Lösung|Er bleibt wütend auf die Kinder|Er will den Biber selber fangen|Er verkauft die Wiese"
+    ]
+   },
+   {
+    "lang": "de",
+    "title": "Der Flohmarkt",
+    "photo": "",
+    "text": "Am Samstag war Flohmarkt auf dem Dorfplatz. Amir und seine Schwester Sara durften einen Tisch mieten. Er kostete 8 Franken. Darauf legten sie zehn Comics, vier Spiele und ein altes Skateboard.\n\nFür jeden Comic wollten sie 2 Franken, für jedes Spiel 5 Franken. Beim Skateboard waren sie nicht einig. «15 Franken», meinte Amir. «Schau, ein Rad klemmt», sagte Sara. «Das müssen wir ehrlich sagen. 10 Franken sind genug.»\n\nBis zum Mittag waren alle Comics weg, aber kein einziges Spiel. Da schrieb Sara auf ein Schild: «2 Spiele für 8 Franken!» Eine halbe Stunde später waren auch die vier Spiele verkauft.\n\nKurz vor Schluss kam ein Junge und schaute das Skateboard lange an. Sara zeigte ihm das Rad. «Das kann mein Opa reparieren», sagte er strahlend und zahlte 10 Franken. Amir staunte. «Du hast ihm den Fehler gezeigt, und er hat es trotzdem gekauft.» – «Nicht trotzdem», sagte Sara. «Vielleicht gerade deshalb.»",
+    "q": [
+     "Wie viel kostete der Tisch?|8 Franken|10 Franken|15 Franken|5 Franken",
+     "Wie viel nahmen sie mit den Comics ein?|20 Franken|10 Franken|12 Franken|25 Franken",
+     "Wie viel nahmen sie mit den vier Spielen ein?|16 Franken|20 Franken|8 Franken|32 Franken",
+     "Wie hoch war der Gewinn am Schluss, wenn man den Tisch abzieht?|38 Franken|46 Franken|54 Franken|30 Franken",
+     "Warum schrieb Sara das Schild?|Weil niemand die Spiele kaufte|Weil Amir es wollte|Weil es regnete|Weil die Comics zu teuer waren",
+     "Was meint Sara mit «Vielleicht gerade deshalb»?|Der Junge vertraute ihr, weil sie ehrlich war|Der Junge mochte kaputte Sachen|Der Preis war zu hoch|Der Opa hatte sie geschickt"
+    ]
+   },
+   {
+    "lang": "en",
+    "title": "The Lost Dog",
+    "photo": "Haushund",
+    "text": "It is Sunday morning. Lily is walking in the park with her brother Ben. It is cold and it is raining. Suddenly they see a small brown dog under a tree. The dog is wet and very hungry.\n\n\"Look, there is a number on his collar!\" says Ben. Lily takes her phone and calls the number. An old man answers. \"That is my dog Rocky! I am looking for him everywhere.\"\n\nTen minutes later the man comes to the park. Rocky runs to him and jumps up. The man is so happy that he buys hot chocolate for Lily and Ben.",
+    "q": [
+     "What is the weather like?|cold and rainy|hot and sunny|windy and dry|It is snowing",
+     "Where is the dog?|under a tree|in a car|on a bench|in the lake",
+     "What does Ben see on the collar?|a number|a picture|a key|a flower",
+     "What is the dog's name?|Rocky|Ben|Lily|Brownie",
+     "What does the man buy for the children?|hot chocolate|ice cream|a new phone|a dog"
+    ]
+   }
+  ],
+  "photos": {}
+ },
+ {
+  "id": 5,
+  "natur": {
+   "q": [
+    "Wie entsteht ein Regenbogen?|Regentropfen zerlegen das Sonnenlicht in Farben|Die Wolken sind bunt|Der Wind malt Streifen|Das Meer spiegelt sich am Himmel|Du siehst ihn nur, wenn die Sonne hinter dir steht und es vor dir regnet.||",
+    "Warum haben Fussballschuhe Stollen?|Sie geben Halt im Rasen|Sie machen den Ball schneller|Sie wärmen die Füsse|Sie machen die Schuhe leichter|Die Stollen drücken sich in den Boden. So rutschst du beim Sprinten nicht weg.|Fussball|Kampf um den Ball",
+    "Wann leuchtet eine Lampe an einer Batterie?|wenn der Stromkreis geschlossen ist|wenn der Stromkreis offen ist|wenn die Lampe kalt ist|wenn man fest pustet|Der Strom muss im Kreis fliessen können. Ein Schalter öffnet und schliesst diesen Kreis.||",
+    "Welcher Planet ist der heisseste?|Venus|Merkur|Mars|Neptun|Dort sind es rund 460 °C. Ihre dicke Lufthülle hält die Wärme fest.||",
+    "Wie heisst unsere Galaxie?|Milchstrasse|Andromeda|Grosser Bär|Polarstern|Sie hat über 100 Milliarden Sterne. Unsere Sonne ist nur einer davon.||",
+    "Was verursacht vor allem Ebbe und Flut?|die Anziehung des Mondes|der Wind|die Fische|die Schiffe|Auch die Sonne hilft mit. An vielen Küsten kommt die Flut etwa zweimal am Tag.|Mond|Der Mond zieht am Wasser der Meere",
+    "Was passiert bei einer Sonnenfinsternis?|Der Mond steht zwischen Sonne und Erde|Die Sonne geht aus|Eine Wolke verdeckt die Sonne|Die Erde steht still|Schau nie ohne Spezialbrille in die Sonne, auch nicht bei einer Finsternis.||",
+    "Welches Organ steuert deinen Körper?|das Gehirn|der Magen|die Niere|die Milz|Es ist nur ein kleiner Teil deines Körpers, braucht aber etwa ein Fünftel der Energie.||",
+    "Welche Organe reinigen dein Blut und bilden Urin?|die Nieren|die Lungen|die Mandeln|die Muskeln|Du hast zwei Nieren. Man kann auch mit einer gesund leben.||",
+    "Welches Vitamin bildet deine Haut mit Hilfe der Sonne?|Vitamin D|Vitamin C|Vitamin A|Vitamin K|Es ist wichtig für starke Knochen. Trotzdem brauchst du im Sommer Sonnencreme.||",
+    "Warum schwitzt du beim Sport?|Der Schweiss kühlt den Körper|Der Körper hat zu viel Zucker|Die Haut wäscht sich|Die Muskeln schrumpfen|Wenn Schweiss verdunstet, nimmt er Wärme mit. Darum musst du danach genug trinken.||",
+    "Wie warm ist dein Körper ungefähr, wenn du gesund bist?|37 °C|27 °C|42 °C|20 °C|Ab etwa 38 °C spricht man von Fieber. Damit wehrt sich der Körper gegen Krankheiten.||",
+    "Welches ist der längste Knochen des Menschen?|der Oberschenkelknochen|der Oberarmknochen|das Schlüsselbein|das Schienbein|Der kleinste Knochen ist der Steigbügel im Ohr. Er ist nur etwa 3 Millimeter gross.|Skelett des Menschen|Eine alte Zeichnung des Skeletts",
+    "Was tragen Bienen von Blüte zu Blüte?|Blütenstaub|Erde|Samen|Blätter|So werden Blüten bestäubt. Erst dann können Äpfel und Kirschen wachsen.|Westliche Honigbiene|Eine Honigbiene an einer Blüte",
+    "Was ist ein Pilz?|weder Pflanze noch Tier|eine Pflanze|ein Tier|ein Stein|Pilze bilden eine eigene Gruppe. Der grösste Teil wächst als feines Geflecht im Boden.||",
+    "Wo ist der Schall schneller?|im Wasser|in der Luft|in beiden gleich|im leeren Weltall|Im Wasser ist er mehr als viermal so schnell wie in der Luft.||",
+    "Warum schwimmt Öl auf Wasser?|Öl ist leichter als gleich viel Wasser|Öl ist wärmer als Wasser|Öl hat Angst vor Wasser|Wasser ist klebrig|Ein Liter Öl wiegt weniger als ein Liter Wasser. Ausserdem mischen sich die beiden nicht.||",
+    "Warum streut man im Winter Salz auf die Strasse?|Salzwasser gefriert erst bei tieferen Temperaturen|Salz ist warm|Salz färbt den Schnee|Salz macht die Autos leichter|Zu viel Salz schadet aber den Bäumen am Strassenrand.||",
+    "Warum steigt ein Heissluftballon auf?|Warme Luft ist leichter als kalte|Der Stoff ist aus Papier|Die Vögel ziehen ihn|Der Korb hat Flügel|Die Brüder Montgolfier liessen 1783 den ersten Ballon mit Menschen steigen.||",
+    "Welches Gas macht die Blasen im Mineralwasser?|Kohlendioxid|Sauerstoff|Helium|Wasserstoff|Das gleiche Gas atmest du aus.||",
+    "Warum ist das Atmen auf sehr hohen Bergen schwierig?|Die Luft ist dünner|Die Luft ist zu nass|Es ist zu hell|Der Boden ist zu hart|Auf dem Mount Everest bekommst du pro Atemzug nur etwa ein Drittel des Sauerstoffs wie am Meer.|Mount Everest|Der Mount Everest von Norden",
+    "Welcher Stern zeigt dir in der Nacht, wo Norden ist?|der Polarstern|die Sonne|der Sirius|die Venus|Früher fanden Seeleute mit ihm den Weg über das Meer.||",
+    "Was braucht ein Feuer ausser Hitze und Brennstoff?|Sauerstoff|Wasser|Sand|Dunkelheit|Darum erstickt ein Feuer unter einer Löschdecke.||",
+    "Was geschieht mit gesammelten Aludosen?|Sie werden geschmolzen und neu verwendet|Sie werden im See versenkt|Sie werden zu Papier|Sie werden gegessen|Das braucht bis zu 95 Prozent weniger Energie, als neues Aluminium herzustellen.||"
+   ]
+  },
+  "welt": {
+   "q": [
+    "Wann ist der Schweizer Nationalfeiertag?|am 1. August|am 1. Januar|am 6. Dezember|am 1. Mai|Der Bundesbrief ist auf Anfang August 1291 datiert.|Bundesbrief von 1291|Der Bundesbrief",
+    "Welche Form hat die Flagge der Schweiz?|quadratisch|rund|dreieckig|oval|Nur die Schweiz und der Vatikan haben als Staaten eine quadratische Flagge.||",
+    "Welcher Schweizer hatte die Idee zum Roten Kreuz?|Henry Dunant|Wilhelm Tell|Roger Federer|Johann Wolfgang von Goethe|Er sah 1859 viele Verletzte nach einer Schlacht. 1901 erhielt er den ersten Friedensnobelpreis.||",
+    "In welcher Stadt steht das Kolosseum?|in Rom|in Athen|in Madrid|in Wien|Vor fast 2000 Jahren hatten dort rund 50 000 Zuschauer Platz, wie in einem grossen Stadion.||",
+    "In welchem Land steht der Taj Mahal?|Indien|China|Ägypten|Brasilien|Ein Herrscher liess ihn als Grabmal für seine Frau bauen.||",
+    "Wie heisst das längste Gebirge an Land?|die Anden|die Alpen|der Himalaya|der Jura|Die Anden ziehen sich rund 7000 Kilometer durch Südamerika.||",
+    "Welches ist der tiefste See der Welt?|der Baikalsee|der Bodensee|der Genfersee|der Viktoriasee|Er liegt in Russland und ist über 1600 Meter tief.||",
+    "Welches ist die grösste Insel der Welt?|Grönland|Island|Sizilien|Madagaskar|Der grösste Teil liegt unter dickem Eis. Australien zählt als Kontinent.||",
+    "Welcher Kontinent hat keine Städte und keine Staaten?|die Antarktis|Australien|Afrika|Südamerika|Dort arbeiten nur Forscherinnen und Forscher auf Stationen.|Kaiserpinguin|Pinguine in der Antarktis",
+    "Wobei kann ein Fussballer nicht im Abseits stehen?|beim Einwurf|beim Freistoss|beim langen Pass|beim Kopfball|Auch bei Eckball und Abstoss gibt es kein direktes Abseits.|Fussballspiel|",
+    "Wie lang ist ein Marathon ungefähr?|42 Kilometer|10 Kilometer|21 Kilometer|100 Kilometer|Genau sind es 42,195 Kilometer.||",
+    "Mit welchem Geld bezahlt man in Japan?|Yen|Euro|Dollar|Franken|Eine Münze zu 5 Yen hat ein Loch in der Mitte und gilt als Glücksbringer.||"
+   ],
+   "cap": [
+    "Island|Reykjavík|is|",
+    "Estland|Tallinn|ee|",
+    "Kroatien|Zagreb|hr|",
+    "Slowenien|Ljubljana|si|",
+    "Montenegro|Podgorica|me|",
+    "der Türkei|Ankara|tr|",
+    "Kanada|Ottawa|ca|",
+    "Argentinien|Buenos Aires|ar|",
+    "Australien|Canberra|au|",
+    "Ägypten|Kairo|eg|Pyramiden von Gizeh",
+    "Marokko|Rabat|ma|",
+    "Südkorea|Seoul|kr|"
+   ],
+   "hist": [
+    "In Athen fanden die ersten Olympischen Spiele der Neuzeit statt|1896|Es waren nur Männer dabei. Frauen durften erst vier Jahre später starten.|",
+    "Im alten Griechenland fanden die ersten bekannten Olympischen Spiele statt|-776|Am Anfang gab es nur einen einzigen Wettlauf.|",
+    "Juri Gagarin flog als erster Mensch ins Weltall|1961|Er umrundete die Erde einmal. Der Flug dauerte 108 Minuten.|",
+    "Die Frauen in der Schweiz erhielten auf Bundesebene das Stimmrecht|1971|Vorher durften nur die Männer über Gesetze der ganzen Schweiz abstimmen.|",
+    "Der Gotthard-Basistunnel wurde eröffnet|2016|Der Bau dauerte rund 17 Jahre.|",
+    "Ötzi, der Mann aus dem Eis, lebte in den Alpen|-3300|Wanderer fanden ihn 1991 im Eis. Er trug ein Beil aus Kupfer.|",
+    "Das erste iPhone kam auf den Markt|2007|Vorher hatten die meisten Handys Tasten.|"
+   ]
+  },
+  "tiere": {
+   "q": [
+    "Welche Farbe hat die Haut eines Eisbären unter dem Fell?|schwarz|weiss|rot|gelb|Die Haare sind durchsichtig und innen hohl. Sie sehen nur weiss aus.||",
+    "Welches Säugetier legt Eier?|das Schnabeltier|der Delfin|der Koala|die Fledermaus|Es lebt in Australien. Die Männchen haben sogar einen Giftsporn am Hinterbein.||",
+    "Welche Schlange wird am längsten?|der Netzpython|die Kreuzotter|die Ringelnatter|die Klapperschlange|Er kann über 6 Meter lang werden. Er ist nicht giftig, sondern erwürgt seine Beute.||",
+    "Wo wächst ein Känguru-Baby nach der Geburt weiter?|im Beutel der Mutter|in einem Nest|in einer Höhle|im Wasser|Bei der Geburt ist es kaum grösser als eine Bohne.||",
+    "Wie nennt man eine Gruppe von Wölfen?|Rudel|Schwarm|Herde|Kolonie|Meist ist es eine Familie: die Eltern und ihre Jungen.||",
+    "Welche Form haben die Waben der Honigbienen?|sechseckig|rund|viereckig|dreieckig|So passt am meisten Honig hinein, und die Bienen brauchen wenig Wachs.|Westliche Honigbiene|Eine Honigbiene",
+    "Warum sind Regenwürmer gut für den Garten?|Sie lockern die Erde|Sie fressen Schnecken|Sie giessen die Pflanzen|Sie verjagen Katzen|Ihr Kot ist ausserdem ein guter Dünger.||",
+    "Welches Tier kann über 150 Jahre alt werden?|die Riesenschildkröte|das Pferd|der Löwe|der Hase|Die Schildkröte Jonathan auf der Insel St. Helena schlüpfte um das Jahr 1832.||",
+    "Welches Tier kann starke Stromschläge austeilen?|der Zitteraal|der Goldfisch|der Seestern|die Forelle|Manche Arten schaffen über 800 Volt. Damit betäuben sie ihre Beute.||",
+    "Warum sind Flamingos rosa?|wegen der Farbstoffe in ihrem Futter|wegen der Sonne|weil sie sich schämen|wegen des kalten Wassers|Küken sind grau. Die Farbe kommt mit der Zeit von Krebschen und Algen.||",
+    "Warum trommelt ein Specht oft an einen Baum?|Er zeigt: Das ist mein Revier|Er hat Kopfweh|Er will den Baum fällen|Er übt das Fliegen|Mit dem Schnabel holt er auch Insekten aus dem Holz und baut Höhlen.||",
+    "Was frisst der Bartgeier vor allem?|Knochen|Gras|Fische|Beeren|Grosse Knochen lässt er aus der Höhe auf Felsen fallen, bis sie zerbrechen.||",
+    "Wozu spritzt ein Tintenfisch Tinte?|um vor Feinden zu fliehen|um zu schreiben|um Eier zu färben|um das Wasser zu wärmen|Die dunkle Wolke verwirrt den Angreifer. So bleibt Zeit zum Wegschwimmen.|Gewöhnlicher Krake|Auch Kraken können Tinte spritzen",
+    "Wozu braucht ein Elefant seine grossen Ohren auch noch?|zum Abkühlen|zum Fliegen|zum Trinken|zum Graben|In den Ohren fliesst viel Blut. Beim Wedeln gibt es Wärme ab.||",
+    "Wohin fliegen viele Störche im Herbst?|nach Afrika|an den Nordpol|nach Kanada|nach Japan|Sie nutzen warme Aufwinde und segeln weite Strecken fast ohne Flügelschlag.||",
+    "Welches Tier ist mit dem Menschen am nächsten verwandt?|der Schimpanse|der Bär|das Schwein|der Hund|Genauso nah verwandt ist der Bonobo. Schimpansen benutzen sogar Werkzeuge.||"
+   ]
+  },
+  "deutsch": {
+   "spell": [
+    "Zuschauer|Zuschauher|Zuschaur",
+    "Mittwoch|Mitwoch|Mittwog",
+    "Frühling|Früling|Frühlig",
+    "endlich|entlich|endlig",
+    "Verkehr|Verker|Ferkehr",
+    "Fernseher|Fernseer|Vernseher",
+    "Kapitän|Kapiten|Kappitän",
+    "Medaille|Medalje|Medallie",
+    "Temperatur|Temparatur|Temperratur",
+    "Gymnastik|Gimnastik|Gymnastick",
+    "ungefähr|ungefär|ungefehr",
+    "Überraschung|Überaschung|Überrachung",
+    "Kreuzung|Kreutzung|Kräuzung",
+    "hoffentlich|hofentlich|hoffendlich"
+   ],
+   "art": [
+    "Gebirge|das",
+    "Insel|die",
+    "Wüste|die",
+    "Vulkan|der",
+    "Meer|das",
+    "Kartoffel|die",
+    "Abenteuer|das",
+    "Erfolg|der",
+    "Medaille|die",
+    "Werkzeug|das",
+    "Schlüssel|der",
+    "Honig|der"
+   ],
+   "wort": [
+    "Freundschaft|Nomen",
+    "sammeln|Verb",
+    "pünktlich|Adjektiv",
+    "Reichtum|Nomen",
+    "flüstern|Verb",
+    "geduldig|Adjektiv",
+    "Erlebnis|Nomen",
+    "begreifen|Verb",
+    "winzig|Adjektiv",
+    "vorsichtig|Adjektiv"
+   ],
+   "pl": [
+    "das Blatt|die Blätter|die Blatte|die Blätte",
+    "die Stadt|die Städte|die Stadten|die Städten",
+    "der Vogel|die Vögel|die Vogel|die Vögels",
+    "das Dach|die Dächer|die Dache|die Däche",
+    "der Sohn|die Söhne|die Sohne|die Söhner",
+    "das Rätsel|die Rätsel|die Rätseln|die Rätsels",
+    "die Firma|die Firmen|die Firmas|die Firmens",
+    "der Stuhl|die Stühle|die Stuhle|die Stühler"
+   ]
+  },
+  "english": {
+   "en": [
+    "springen|to jump|sport|",
+    "werfen|to throw|sport|",
+    "fangen|to catch|sport|",
+    "schwimmen|to swim|sport|",
+    "Bauer|farmer|people|",
+    "Koch|cook|people|",
+    "Polizist|police officer|people|",
+    "Königin|queen|people|",
+    "Insel|island|place|",
+    "Dorf|village|place|",
+    "Burg|castle|place|",
+    "See (der)|lake|place|",
+    "langweilig|boring|adj|",
+    "gefährlich|dangerous|adj|",
+    "sauber|clean|adj|",
+    "laut|loud|adj|",
+    "Adler|eagle|animal|",
+    "Wal|whale|animal|Blauwal",
+    "Schlange|snake|animal|",
+    "Eichhörnchen|squirrel|animal|",
+    "Kunde|customer|money|",
+    "Laden|shop|money|",
+    "ausleihen (von jemandem)|to borrow|money|",
+    "Rechnung|bill|money|"
+   ],
+   "satz": [
+    "What ___ he doing?|is|are|does|Was macht er gerade?",
+    "I ___ a film last night.|saw|see|seen|Ich habe gestern Abend einen Film gesehen. Vergangenheit von see: saw.",
+    "___ book is this?|Whose|Who|Where|Wessen Buch ist das?",
+    "It is the ___ mountain in the world.|highest|higher|high|Es ist der höchste Berg der Welt. high, higher, the highest.",
+    "She goes to school ___ bus.|by|with|at|Sie fährt mit dem Bus zur Schule. Bei Verkehrsmitteln steht by.",
+    "They ___ not playing today.|are|is|do|Sie spielen heute nicht.",
+    "My birthday is ___ May.|in|on|at|Mein Geburtstag ist im Mai. Bei Monaten steht in.",
+    "___ you swim?|Can|Are|Is|Kannst du schwimmen?",
+    "The children ___ in the park.|are|is|am|Die Kinder sind im Park. children ist Mehrzahl.",
+    "Can I have ___ water, please?|some|a|many|Kann ich bitte etwas Wasser haben? Wasser kann man nicht zählen."
+   ]
+  },
+  "shqip": {
+   "sq": [
+    "Auto|makinë|thing|",
+    "Fenster|dritare|thing|",
+    "Stuhl|karrige|thing|",
+    "Ei|vezë|food|",
+    "Salz|kripë|food|",
+    "Fleisch|mish|food|",
+    "Fisch|peshk|animal|",
+    "Wolf|ujk|animal|",
+    "Regen|shi|nature|",
+    "Fluss|lumë|nature|Rhein",
+    "Grossmutter|gjyshe|family|",
+    "Grossvater|gjysh|family|",
+    "Guten Morgen|mirëmëngjes|talk|",
+    "bitte|të lutem|talk|"
+   ]
+  },
+  "stories": [
+   {
+    "lang": "de",
+    "title": "Der Ersatztorhüter",
+    "photo": "Torwart (Fussball)",
+    "text": "Finn sass seit sechs Spielen auf der Bank. Er war der zweite Torhüter, und der erste hiess Dario und war richtig gut. Trotzdem kam Finn in jedes Training zehn Minuten früher und übte Abstösse.\n\nIm Halbfinal stiess Dario in der 50. Minute mit einem Stürmer zusammen und hielt sich das Handgelenk. Der Trainer drehte sich um. «Finn, warmlaufen!» Finns Knie wurden weich wie Butter.\n\nDer erste Schuss rutschte ihm durch die Hände. 1:1. Finn wollte im Boden versinken. Da rief jemand von der Bank: «Kopf hoch! Der nächste gehört dir!» Es war Dario, mit einem Eisbeutel auf der Hand.\n\nEs kam zum Penaltyschiessen. Dario hatte Finn vorher etwas ins Ohr geflüstert: «Der Grosse mit der Nummer 9 schiesst immer nach links.» Beim letzten Schuss lief die Nummer 9 an. Finn sprang, streckte sich und spürte den Ball an den Fingerspitzen. Gehalten!\n\nAlle rannten zu Finn. Finn aber rannte zur Bank.",
+    "q": [
+     "Woran sieht man, dass Finn nicht aufgab?|Er kam früher ins Training und übte|Er wechselte den Verein|Er beschwerte sich beim Trainer|Er spielte lieber als Stürmer",
+     "Warum musste Finn ins Tor?|Dario hatte sich verletzt|Dario hatte Rot gesehen|Dario kam zu spät|Dario war müde",
+     "Was bedeutet «Finns Knie wurden weich wie Butter»?|Er war sehr nervös|Er hatte sich verletzt|Ihm war heiss|Er war müde vom Rennen",
+     "Welchen Tipp gab Dario?|Die Nummer 9 schiesst nach links|Die Nummer 9 schiesst in die Mitte|Finn soll stehen bleiben|Finn soll laut rufen",
+     "Warum rannte Finn am Schluss wohl zur Bank?|Er wollte Dario danken und mit ihm feiern|Er hatte Durst|Er wollte ausgewechselt werden|Er suchte seine Handschuhe"
+    ]
+   },
+   {
+    "lang": "de",
+    "title": "Kuchen für das Klassenlager",
+    "photo": "",
+    "text": "Die Klasse 5b wollte im Klassenlager in den Seilpark. Das kostete zusammen 120 Franken, aber die Klassenkasse war leer. «Wir verkaufen Kuchen», schlug Elif vor.\n\nFür Mehl, Eier, Butter und Schokolade bezahlten sie 30 Franken. Am Freitag schnitten sie fünf Kuchen in je zwölf Stücke. Ein Stück kostete 2 Franken.\n\nIn der grossen Pause ging alles schnell. Nach dem Unterricht aber standen noch zwanzig Stücke auf dem Tisch, und es begann zu regnen. «Jetzt kommt niemand mehr», seufzte Luca. Elif schaute zur Bushaltestelle. Dort warteten viele Leute unter dem Dach. «Wenn die Leute nicht zu uns kommen, gehen wir zu ihnen», sagte sie.\n\nMit zwei Tabletts und einem grossen Regenschirm zogen sie los. Eine Viertelstunde später waren die Tabletts leer. Kein Stück war übrig, nicht einmal für Luca. «Macht nichts», lachte er. «Dafür esse ich im Lager zwei Portionen Spaghetti.»",
+    "q": [
+     "Wofür brauchte die Klasse das Geld?|für den Seilpark|für neue Bücher|für einen Regenschirm|für das Schulhaus",
+     "Wie viele Stücke Kuchen gab es insgesamt?|60|48|20|72",
+     "Wie viel Geld nahm die Klasse insgesamt ein?|120 Franken|60 Franken|90 Franken|150 Franken",
+     "Wie viel Gewinn blieb nach Abzug der Zutaten?|90 Franken|120 Franken|100 Franken|30 Franken",
+     "Reicht der Gewinn für den Seilpark?|Nein, es fehlen 30 Franken|Ja, genau|Ja, es bleiben 30 Franken|Nein, es fehlen 60 Franken",
+     "Welche gute Idee hatte Elif im Regen?|Sie brachte den Kuchen zu den Leuten|Sie senkte den Preis|Sie wartete bis Montag|Sie ass den Rest selber"
+    ]
+   },
+   {
+    "lang": "en",
+    "title": "A Day in London",
+    "photo": "Tower Bridge",
+    "text": "Today class 4 is in London. The children are very excited. In the morning they walk over Tower Bridge. It is windy, and Tom's red cap flies into the river. \"Oh no, my cap!\" he shouts.\n\nAt one o'clock they eat sandwiches in a park. A squirrel comes and takes a piece of bread from Mia's hand. Everybody laughs.\n\nIn the afternoon they visit a big museum. Tom likes the dinosaurs best. In the museum shop Mia buys a small present. On the bus she gives it to Tom. It is a new cap with a dinosaur on it!",
+    "q": [
+     "What happens to Tom's cap?|It flies into the river|A squirrel takes it|He leaves it on the bus|He gives it to Mia",
+     "Where do the children eat?|in a park|in the museum|on the bridge|at school",
+     "What does the squirrel take?|a piece of bread|a cap|an apple|a present",
+     "What does Tom like best in the museum?|the dinosaurs|the shop|the paintings|the bus",
+     "Why does Mia buy a cap?|Because Tom lost his cap|Because she is cold|Because it is her birthday|Because it is raining"
+    ]
+   }
+  ],
+  "photos": {}
+ }
+]
