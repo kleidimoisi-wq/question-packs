@@ -1,6 +1,7 @@
 "use strict";
 const app = document.getElementById("app");
-const KEY = "swimstar.progress";
+const KEY = "swimstar.course2"; // the first course used "swimstar.progress"
+const BEST = "swimstar.best";
 const read = k => { try { return localStorage.getItem(k); } catch { return null; } };
 const write = (k, v) => { try { localStorage.setItem(k, v); return true; } catch { return false; } };
 
@@ -51,6 +52,7 @@ function home() {
       "Tap Share, then “Add to Home Screen”. Always start from the icon, because progress made here in the browser isn't copied to it."),
     next ? nextCard(next) : h("a", { class: "card done", href: "#/diploma" }, drawing("diploma"),
       h("h2", {}, "All 12 goals reached!"), h("span", { class: "big white" }, "Show the diploma")),
+    h("div", { class: "pair" }, h("a", { href: "#/shy" }, "When she is shy"), h("a", { href: "#/best" }, "Her records")),
     h("h2", { class: "head" }, "Lessons"),
     h("ul", { class: "list" }, DATA.lessons.map(l => {
       const done = progress.isDone(l.id);
@@ -62,7 +64,7 @@ function home() {
     h("p", { class: "note" }, `${progress.doneCount} of ${DATA.lessons.length} goals reached. Repeating a lesson is normal.`),
     h("p", { class: "note", id: "offline" }, offlineText()),
     h("button", { class: "danger", onclick() {
-      if (confirm("Delete all progress in Swim Star?")) { progress = new Progress(); save(); show(); }
+      if (confirm("Delete all progress and records in Swim Star?")) { progress = new Progress(); save(); write(BEST, "{}"); show(); }
     } }, "Delete all progress"),
   ];
 }
@@ -90,6 +92,7 @@ function lessonPage(l) {
     h("section", { class: "box" }, h("h3", {}, "Goal"), h("p", { class: "strong" }, l.goal),
       h("p", {}, `${l.pool}, about ${l.minutes} minutes`), h("p", {}, `Bring: ${l.bring}`)),
     h("section", { class: "box" }, h("h3", {}, "Safety"), h("p", {}, l.safety)),
+    h("section", { class: "box brave" }, h("h3", {}, "If she is shy"), h("p", {}, l.shy)),
     progress.canTrain(l.id)
       ? h("a", { class: "big", href: `#/train/${l.id}` }, done ? "Practise this lesson again" : progress.unfinished(l.id, Date.now()) ? "Continue lesson" : "Start lesson")
       : h("p", { class: "note" }, `First reach the goal of lesson ${next.id}, ${next.title}. You can already read everything here.`),
@@ -174,6 +177,38 @@ const safetyPage = () => [
   h("ul", { class: "rules" }, DATA.safety.map(r => h("li", {}, r))),
   h("a", { class: "big", href: "#/", onclick: () => write("swimstar.safety", "1") }, "OK"),
 ];
+const shyPage = () => [
+  bar("When she is shy", ["Lessons", "#/"]), h("h1", {}, "When she is shy"),
+  h("ul", { class: "rules" }, DATA.shy.map(r => h("li", {}, r))),
+];
+
+// ---------- Records, kept only on this iPhone ----------
+const RECORDS = [
+  ["front", "Swimming on her tummy", "m"], ["back", "Swimming on her back", "m"],
+  ["lily", "Water lily (back float)", "seconds"], ["plane", "Aeroplane (tummy float)", "seconds"],
+  ["rings", "Rings picked up", "rings"],
+];
+function readBest() {
+  try { const b = JSON.parse(read(BEST)); return b && typeof b === "object" ? b : {}; } catch { return {}; }
+}
+function bestPage() {
+  const best = readBest();
+  return [bar("Her records", ["Lessons", "#/"]), h("h1", {}, "Her records"),
+    h("p", {}, "For the two of you, not for comparing with others. Only write down what happened by itself. Don't test her for it, and never have contests in holding her breath."),
+    h("div", { class: "list" }, RECORDS.map(([k, name, unit]) => {
+      const set = n => {
+        best[k] = Math.min(999, Math.max(0, Math.round(n) || 0));
+        if (!write(BEST, JSON.stringify(best))) alert("This record could not be saved.");
+      };
+      const out = h("input", { class: "count", inputmode: "numeric", maxlength: 3, "aria-label": `${name}, ${unit}`, value: String(Number(best[k]) || 0),
+        onfocus: () => out.select(), oninput: () => set(Number(out.value)), onblur: () => { out.value = String(best[k] || 0); } });
+      const step = d => () => { set((best[k] || 0) + d); out.value = String(best[k]); };
+      return h("div", { class: "row" }, h("span", { class: "grow" }, h("b", {}, name), h("small", {}, unit)),
+        h("button", { class: "step", "aria-label": `${name}: less`, onclick: step(-1) }, "−"), out,
+        h("button", { class: "step", "aria-label": `${name}: more`, onclick: step(1) }, "+"));
+    })),
+    h("p", { class: "note" }, "Saved only on this iPhone.")];
+}
 
 function drawDiploma(c, name, at) {
   const x = c.getContext("2d"), W = c.width, H = c.height, f = "ui-rounded, -apple-system, system-ui, sans-serif";
@@ -186,7 +221,7 @@ function drawDiploma(c, name, at) {
   x.fillStyle = "#fff"; x.textAlign = "center";
   const line = (t, y, size, weight) => { do { x.font = `${weight} ${size}px ${f}`; } while (x.measureText(t).width > W - 130 && --size > 12); x.fillText(t, W / 2, y); };
   line("Schwimm-Diplom", 420, 100, 700); line(name || " ", 540, 76, 600);
-  line("kann schweben, gleiten, sich drehen", 655, 42, 400); line("und die ersten Meter alleine schwimmen.", 712, 42, 400);
+  line("kann gleiten, sich drehen und die ersten Meter", 655, 42, 400); line("auf dem Bauch und auf dem Rücken schwimmen.", 712, 42, 400);
   line(new Date(at).toLocaleDateString("de-CH", { day: "numeric", month: "long", year: "numeric" }), 815, 40, 400);
 }
 function diplomaPage() {
@@ -214,7 +249,7 @@ function show(moved) {
   const training = page === "train" && !!l;
   if (!training) run = null;
   const y = scrollY;
-  const nodes = training ? trainPage(l) : page === "lesson" && l ? lessonPage(l) : page === "safety" ? safetyPage() : page === "diploma" ? diplomaPage() : home();
+  const nodes = training ? trainPage(l) : page === "lesson" && l ? lessonPage(l) : page === "safety" ? safetyPage() : page === "diploma" ? diplomaPage() : page === "shy" ? shyPage() : page === "best" ? bestPage() : home();
   app.className = training ? "training" : page || "home";
   app.replaceChildren(...nodes.filter(Boolean));
   scrollTo(0, moved || training ? 0 : y);
@@ -227,6 +262,9 @@ addEventListener("storage", e => { if (e.key === KEY) { progress = Progress.from
 let offline = false;
 function offlineText() { return offline ? "Ready to use without internet." : "Getting ready for use without internet…"; }
 if ("serviceWorker" in navigator) {
+  // Show a new version straight away, but never in the middle of a lesson.
+  if (navigator.serviceWorker.controller)
+    navigator.serviceWorker.addEventListener("controllerchange", () => { if (!run) location.reload(); }, { once: true });
   navigator.serviceWorker.register("sw.js").catch(() => {});
   navigator.serviceWorker.ready.then(() => { offline = true; const n = document.getElementById("offline"); if (n) n.textContent = offlineText(); });
 }
